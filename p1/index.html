@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reto de escritura</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="layout">
+    <header class="page-header">
+      <h1>Reto de escritura</h1>
+      <button id="theme" class="theme">◐ MODO OSCURO</button>
+    </header>
+
+    <section class="tester" aria-label="Reto de escritura de 60 segundos">
+      <div class="tester-head">
+        <div class="round-info"><span class="label">RONDA</span><h2>60 segundos</h2></div>
+        <div class="wpm-panel"><span>PALABRAS POR MINUTO</span><strong id="wpm">0</strong><small>WPM</small></div>
+        <div class="live-stat"><span>PRECISIÓN</span><b id="accuracy">100%</b></div>
+        <div class="live-stat"><span>TIEMPO</span><b id="countdown">60s</b></div>
+      </div>
+
+      <div id="quote" class="quote" aria-live="polite"></div>
+      <textarea id="typing" placeholder="Empieza a escribir aquí…" spellcheck="false" autocomplete="off" autocapitalize="off"></textarea>
+      <div class="progress"><i id="bar"></i></div>
+      <div class="actions"><span id="status">Empieza a escribir para iniciar</span><button id="reset">↻ NUEVA RONDA</button></div>
+    </section>
+
+    <section class="records" aria-labelledby="records-title">
+      <div class="records-heading"><div><span class="label">TUS RESULTADOS</span><h2 id="records-title">Top 3 más rápidos</h2></div><button id="clear-records" class="clear-records">BORRAR RECORDS</button></div>
+      <ol id="records-list" class="records-list"></ol>
+      <p id="empty-records" class="empty-records">Completa una ronda para guardar tu primer record.</p>
+    </section>
+  </main>
+  <script src="jquery-3.7.1.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
